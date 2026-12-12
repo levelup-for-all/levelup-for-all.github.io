@@ -5,3 +5,4 @@ h1{font-size:40px;line-height:1.15;margin:0 0 12px}h2{font-size:22px;margin:36px
 p,li{color:var(--ink2)}a{color:var(--green)}.muted{color:var(--muted);font-size:15px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:24px;margin:28px 0}
 nav{margin-top:40px;font-size:15px}nav a{margin-right:18px}
+.yt{display:flex;gap:14px;align-items:center}.yt svg{flex:none}
